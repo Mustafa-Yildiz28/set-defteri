@@ -6,3 +6,6 @@ setdefteri.db
 .vercel
 .venv/
 .claude/
+
+.vercel
+.env*
