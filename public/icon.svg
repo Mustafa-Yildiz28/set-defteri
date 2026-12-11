@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1C1B19"/>
+  <rect x="96" y="150" width="320" height="10" fill="#ECE7DE"/>
+  <rect x="96" y="172" width="320" height="4" fill="#ECE7DE"/>
+  <text x="256" y="372" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="210" fill="#ECE7DE">III</text>
+  <rect x="96" y="402" width="320" height="4" fill="#C9A86A"/>
+</svg>
